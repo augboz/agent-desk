@@ -11,6 +11,10 @@ It sleeps while the chat is idle and wakes up and works while Claude is busy.
 A progress bar fills as Claude ticks off its task list, and a "!" pops up when
 Claude needs your answer.
 
+![The taskbar strip in motion: wizards wake up and work while their bars fill, turn green and go back to sleep when done, and show a "!" when Claude needs you](docs/strip.gif)
+
+*The strip in demo mode (`python agent_desk.py --demo`), with animations on.*
+
 ![Agent Desk on the Windows 11 taskbar: wizards on the strip, with two pinned status cards above it](docs/screenshot.png)
 
 > [!IMPORTANT]
